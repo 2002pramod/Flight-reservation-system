@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flight reservation</title>
+    <link rel="stylesheet" type="text/css" href="/css/index.css">
+</head>
+<body>
+<h2><span id="username"></span></h2>
+
+
+<div class="navbar">
+    <div class="nav-links">
+        <button onclick="loadSection('home')">Home</button>
+        <button onclick="loadSection('flight')">Flights</button>
+        <button onclick="loadSection('bookings')">My Bookings</button>
+        <button onclick="loadSection('search')">Search Flight</button>
+    </div>
+    <div class="user-avatar" onclick="toggleUserPanel()" id="userAvatar"></div>
+</div>
+
+<div id="content">
+<!--Dynamic content will be loaded here-->
+</div>
+
+<div id="userPanel" class="slide-panel">
+    <h3>User Profile</h3>
+    <span class="close-btn" onclick="toggleUserPanel()" style="float:right;cursor:pointer;font-size:20px;">×</span>
+    <p><strong>Full name:</strong> <span id="fullName"></span></p>
+    <p><strong>Email:</strong> <span id="email"></span></p>
+    <p><strong>Phone Number:</strong> <span id="phoneNumber"></span></p>
+    <p><strong>Role:</strong> <span id="role"></span></p>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+<!--Flights section-->
+<!--<section id="flight-section">-->
+<!--    <h2>Available Flights</h2>-->
+<!--    <div id="flights-list"></div>-->
+<!--</section>-->
+
+<!--My bookings section-->
+<!--<section id="bookings-section">-->
+<!--    <h2>My Bookings</h2>-->
+<!--    <div id="bookings-list"></div>-->
+<!--</section>-->
+
+<!--Flight search-->
+<!--<section id="flightSearch-section">-->
+<!--    <h2>Search flight</h2>-->
+<!--    <form id="flightSearch">-->
+<!--        <input type="text" id="origin" placeholder="Origin"/> -> <input type="text" id="destination" placeholder="Destination"/><br/>-->
+<!--        <button type="submit">Search</button>-->
+<!--    </form>-->
+
+<!--    <div id="searchFlight-list"></div>-->
+<!--</section>-->
+
+<!--<button onclick="logout()">Logout</button>-->
+<script src="js/index.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

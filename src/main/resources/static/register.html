@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+  <link rel="stylesheet" type="text/css" href="/css/register.css">
+</head>
+<body>
+<h2>Register</h2>
+<form id="registerForm">
+  <input type="email" id="email" placeholder="Email" required/><br/>
+  <input type="password" id="password" placeholder="Password" required/><br/>
+  <input type="text" id="first_name" placeholder="First Name" required><br/>
+  <input type="text" id="last_name" placeholder="Last Name" required><br/>
+  <input type="text" id="phone_number" placeholder="Phone Number" required><br/>
+  <select id="role">
+    <option value="USER">USER</option>
+    <option value="ADMIN">ADMIN</option>
+  </select>
+  <button type="submit">Register</button>
+</form>
+<script src="js/auth.js"></script>
+</body>
+</html>
